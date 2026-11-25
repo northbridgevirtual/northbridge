@@ -505,10 +505,7 @@
           <span class="lang-inline active" id="nav-about-en">About Us</span>
           <span class="lang-inline" id="nav-about-es">Nosotros</span>
         </a>
-        <a href="#testimonials">
-          <span class="lang-inline active" id="nav-test-en">Testimonials</span>
-          <span class="lang-inline" id="nav-test-es">Testimonios</span>
-        </a>
+      
         <a href="#contact">
           <span class="lang-inline active" id="nav-cont-en">Contact</span>
           <span class="lang-inline" id="nav-cont-es">Contacto</span>
@@ -668,33 +665,17 @@
       </div>
     </section>
 
-    <!-- ABOUT US SECTION -->
+     <!-- ABOUT US SECTION -->
     <section class="section-block" id="about">
       <div class="lang-block active" id="about-det-en">
         <h2 class="section-title">About NorthBridge Support Services</h2>
-        <p>NorthBridge connects businesses to reliable back-office solutions. Built on a strong foundation of executive administrative support—managing calendars, inboxes, and day-to-day operations—we provide pre-payroll time tracking, data management, invoice follow-ups, and dependable bilingual coordination. Our mission is to eliminate operational bottlenecks so your enterprise can scale with confidence.</p>
+        <p>We’re NorthBridge Support Services, a business based in Moncton, New Brunswick. We provide remote administrative and operations support to small businesses, with services that fit the way you work. That might mean managing your calendar and booking appointments, keeping up with emails and invoices, or organizing records and preparing timesheets for payroll.</p>
+        <p>We start by getting to know your business and finding out where an extra hand would make your day easier. Together, we agree on what we’ll handle and how we’ll keep you updated. We work in English and Spanish.</p>
       </div>
       <div class="lang-block" id="about-det-es">
         <h2 class="section-title">Sobre NorthBridge Support Services</h2>
-        <p>NorthBridge conecta empresas con soluciones de soporte operativo confiables. Partiendo de una base sólida de asistencia ejecutiva—control de agenda, gestión de correo y flujos diarios—brindamos seguimiento de horas para pre-nómina, gestión de cobros e ingreso de datos, y coordinación bilingüe. Nuestra misión es eliminar cuellos de botella operativos para que su empresa crezca con confianza.</p>
-      </div>
-    </section>
-
-    <!-- TESTIMONIALS SECTION -->
-    <section class="section-block" id="testimonials">
-      <div class="lang-block active" id="test-det-en">
-        <h2 class="section-title">Client Feedback</h2>
-        <div class="testimonial-card">
-          <p>"NorthBridge transformed our back-office routine. Their administrative core, calendar coordination, and precise time auditing saved us hours every single week."</p>
-          <div class="testimonial-author">- Operations Director, Nexis Logistics Solutions</div>
-        </div>
-      </div>
-      <div class="lang-block" id="test-det-es">
-        <h2 class="section-title">Testimonios</h2>
-        <div class="testimonial-card">
-          <p>"NorthBridge transformó nuestra rutina administrativa. Su soporte base en la gestión de agenda, correos y el control de horas nos ahorra tiempo valioso cada semana."</p>
-          <div class="testimonial-author">- Director de Operaciones, Nexis Logistics Solutions</div>
-        </div>
+        <p>Somos NorthBridge Support Services, un negocio de Moncton, New Brunswick. Ofrecemos apoyo administrativo y operativo remoto a pequeños negocios, según su forma de trabajar. Podemos ayudarte, por ejemplo, a gestionar tu agenda y coordinar citas, dar seguimiento a correos y facturas, u organizar registros y preparar las horas para la nómina.</p>
+        <p>Primero conocemos tu negocio y vemos en qué tareas te vendría bien una mano. Juntos acordamos de qué nos encargamos y cómo te mantenemos al tanto. Trabajamos en inglés y español.</p>
       </div>
     </section>
 
@@ -723,11 +704,11 @@
       document.querySelectorAll('.lang-block, .lang-inline').forEach(el => el.classList.remove('active'));
       document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
       
-      if (lang === 'en') {
-        document.querySelectorAll('#hero-en, #core-en, #addon-title-en, #a1-en, #a2-en, #a3-en, #serv-det-en, #about-det-en, #test-det-en, #contact-det-en, #nav-home-en, #nav-serv-en, #nav-about-en, #nav-test-en, #nav-cont-en').forEach(el => el.classList.add('active'));
+     if (lang === 'en') {
+        document.querySelectorAll('#hero-en, #core-en, #addon-title-en, #a1-en, #a2-en, #a3-en, #serv-det-en, #about-det-en, #contact-det-en, #nav-home-en, #nav-serv-en, #nav-about-en, #nav-cont-en').forEach(el => el.classList.add('active'));
         document.querySelectorAll('.lang-btn')[0].classList.add('active');
       } else {
-        document.querySelectorAll('#hero-es, #core-es, #addon-title-es, #a1-es, #a2-es, #a3-es, #serv-det-es, #about-det-es, #test-det-es, #contact-det-es, #nav-home-es, #nav-serv-es, #nav-about-es, #nav-test-es, #nav-cont-es').forEach(el => el.classList.add('active'));
+        document.querySelectorAll('#hero-es, #core-es, #addon-title-es, #a1-es, #a2-es, #a3-es, #serv-det-es, #about-det-es, #contact-det-es, #nav-home-es, #nav-serv-es, #nav-about-es, #nav-cont-es').forEach(el => el.classList.add('active'));
         document.querySelectorAll('.lang-btn')[1].classList.add('active');
       }
     }
