@@ -480,7 +480,9 @@
         font-size: 0.65rem;
       }
     }
-  </style>
+  .service-request { display:inline-block; margin-top:12px; font-weight:700; color:var(--navy); text-decoration:underline; text-underline-offset:3px; }
+.detail-item { scroll-margin-top:24px; }
+</style>
 </head>
 <body>
 
@@ -525,13 +527,13 @@
       <div class="hero-text">
         <div class="lang-block active" id="hero-en">
           <h1>Your Reliable Bridge<br>to Business Success</h1>
-          <p>Integrated virtual operations and dedicated administrative support tailored to growing businesses.</p>
+          <p>Integrated virtual operations and dedicated administrative support tailored to individuals and small businesses.</p>
           <a href="mailto:northbridge.virtual@gmail.com" class="btn-cta">Get in Touch</a>
         </div>
         
         <div class="lang-block" id="hero-es">
           <h1>Su Puente Confiable<br>al Éxito Empresarial</h1>
-          <p>Operaciones virtuales integradas y soporte administrativo dedicado para empresas en crecimiento.</p>
+          <p>Operaciones virtuales integradas y soporte administrativo dedicado para particulares y pequeños negocios.</p>
           <a href="mailto:northbridge.virtual@gmail.com" class="btn-cta">Contáctenos</a>
         </div>
       </div>
@@ -541,140 +543,38 @@
       </div>
     </section>
 
-    <!-- CORE + ADD-ONS SERVICES STRUCTURE -->
-    <section class="services-structure" id="services">
-      
-      <!-- CORE CARD -->
-      <div class="core-card">
-        <div class="lang-block active" id="core-en">
-          <span class="badge-core">Core Foundation (Included in All Services)</span>
-          <div class="core-header">
-            <i class="fas fa-handshake"></i>
-            <h3>General Virtual & Executive Admin Support</h3>
-          </div>
-          <p class="core-desc">The essential operational backbone for every business partnership. We manage inbox organization, calendar scheduling, email filtering, vendor coordination, and daily task workflows to keep operations clear and structured.</p>
-        </div>
-        
-        <div class="lang-block" id="core-es">
-          <span class="badge-core">Base Obligatoria (Incluida en Todos los Servicios)</span>
-          <div class="core-header">
-            <i class="fas fa-handshake"></i>
-            <h3>Soporte Virtual y Administrativo Ejecutivo</h3>
-          </div>
-          <p class="core-desc">La columna vertebral operativa para toda relación comercial. Gestionamos la organización de correos electrónicos, gestión de agenda y calendarios, llamadas, coordinación con proveedores y flujos de trabajo diarios para garantizar el orden de la empresa.</p>
-        </div>
-      </div>
+    <!-- INDEPENDENT SERVICES -->
+<section class="services-structure" id="services">
+<div class="lang-block active" data-lang="en"><h2 class="section-title">Our Services</h2><p class="core-desc" style="margin-bottom:20px">Choose the support you need. Every service is available individually or in combination, without a mandatory package.</p></div>
+<div class="lang-block" data-lang="es"><h2 class="section-title">Nuestros Servicios</h2><p class="core-desc" style="margin-bottom:20px">Elija el apoyo que necesita. Puede contratar cada servicio de forma individual o combinarlos, sin paquetes obligatorios.</p></div>
+<div class="services-grid"><a href="#service-admin" class="service-card"><div class="card-icon"><i class="fas fa-briefcase" aria-hidden="true"></i></div><div class="lang-block active" data-lang="en"><div class="card-title">Administrative Support</div><p class="card-desc">Inbox, calendar and document management.</p></div><div class="lang-block" data-lang="es"><div class="card-title">Apoyo Administrativo</div><p class="card-desc">Gestión de correos, agenda y documentos.</p></div></a>
+<a href="#service-billing" class="service-card"><div class="card-icon"><i class="fas fa-file-invoice-dollar" aria-hidden="true"></i></div><div class="lang-block active" data-lang="en"><div class="card-title">Billing &amp; Accounts Receivable</div><p class="card-desc">Invoice tracking and payment follow-up.</p></div><div class="lang-block" data-lang="es"><div class="card-title">Facturación y Cuentas por Cobrar</div><p class="card-desc">Facturas y seguimiento de pagos.</p></div></a>
+<a href="#service-data" class="service-card"><div class="card-icon"><i class="fas fa-database" aria-hidden="true"></i></div><div class="lang-block active" data-lang="en"><div class="card-title">Data Entry &amp; CRM</div><p class="card-desc">Accurate records, databases and reports.</p></div><div class="lang-block" data-lang="es"><div class="card-title">Registro de Datos y CRM</div><p class="card-desc">Registros, bases de datos y reportes.</p></div></a>
+<a href="#service-payroll" class="service-card"><div class="card-icon"><i class="fas fa-calendar-alt" aria-hidden="true"></i></div><div class="lang-block active" data-lang="en"><div class="card-title">HR &amp; Payroll Support</div><p class="card-desc">Time tracking and pre-payroll preparation.</p></div><div class="lang-block" data-lang="es"><div class="card-title">Apoyo en RR. HH. y Nómina</div><p class="card-desc">Control de horas y preparación de nómina.</p></div></a>
+<a href="#service-bilingual" class="service-card"><div class="card-icon"><i class="fas fa-language" aria-hidden="true"></i></div><div class="lang-block active" data-lang="en"><div class="card-title">Bilingual Operations</div><p class="card-desc">English-Spanish business coordination.</p></div><div class="lang-block" data-lang="es"><div class="card-title">Operaciones Bilingües</div><p class="card-desc">Coordinación empresarial en inglés y español.</p></div></a>
+<a href="#service-personal" class="service-card"><div class="card-icon"><i class="fas fa-user-check" aria-hidden="true"></i></div><div class="lang-block active" data-lang="en"><div class="card-title">Personal Assistant Services</div><p class="card-desc">Appointments, travel and everyday administration.</p></div><div class="lang-block" data-lang="es"><div class="card-title">Servicios de Asistencia Personal</div><p class="card-desc">Citas, viajes y trámites administrativos.</p></div></a></div>
+</section>
+<section class="section-block" id="services-detail">
+<div class="lang-block active" data-lang="en"><h2 class="section-title">Detailed Service Overview</h2></div>
+<div class="lang-block" data-lang="es"><h2 class="section-title">Detalle de Nuestros Servicios</h2></div>
+<div class="details-list"><div class="detail-item" id="service-admin"><div class="lang-block active" data-lang="en"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Administrative Support</h4><p>Email organization, calendar management, appointment scheduling, document preparation and client/vendor coordination to keep your daily work organized.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Service%20inquiry%3A%20Administrative%20Support">Request this service</a></div><div class="lang-block" data-lang="es"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Apoyo Administrativo</h4><p>Organización de correos, gestión de agenda, coordinación de citas, preparación de documentos y comunicación con clientes y proveedores para mantener sus tareas diarias al día.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Consulta%20de%20servicio%3A%20Apoyo%20Administrativo">Solicitar este servicio</a></div></div>
+<div class="detail-item" id="service-billing"><div class="lang-block active" data-lang="en"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Billing &amp; Accounts Receivable</h4><p>Invoice preparation and tracking, payment reminders, accounts receivable updates and billing records. No bookkeeping reconciliations.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Service%20inquiry%3A%20Billing%20%26%20Accounts%20Receivable">Request this service</a></div><div class="lang-block" data-lang="es"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Facturación y Cuentas por Cobrar</h4><p>Preparación y seguimiento de facturas, recordatorios de pago, actualización de cuentas por cobrar y registros de facturación. No realizamos conciliaciones contables.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Consulta%20de%20servicio%3A%20Facturaci%C3%B3n%20y%20Cuentas%20por%20Cobrar">Solicitar este servicio</a></div></div>
+<div class="detail-item" id="service-data"><div class="lang-block active" data-lang="en"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Data Entry &amp; CRM</h4><p>Data entry, spreadsheet updates, database and CRM maintenance, record organization and routine reporting.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Service%20inquiry%3A%20Data%20Entry%20%26%20CRM">Request this service</a></div><div class="lang-block" data-lang="es"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Registro de Datos y CRM</h4><p>Ingreso de datos, actualización de hojas de cálculo, mantenimiento de bases de datos y CRM, organización de registros y reportes rutinarios.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Consulta%20de%20servicio%3A%20Registro%20de%20Datos%20y%20CRM">Solicitar este servicio</a></div></div>
+<div class="detail-item" id="service-payroll"><div class="lang-block active" data-lang="en"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> HR &amp; Payroll Support</h4><p>Timesheet review, vacation and absence tracking, and preparation of reports for your payroll team. We do not process payroll payments or taxes.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Service%20inquiry%3A%20HR%20%26%20Payroll%20Support">Request this service</a></div><div class="lang-block" data-lang="es"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Apoyo en RR. HH. y Nómina</h4><p>Revisión de hojas de tiempo, control de vacaciones y ausencias, y preparación de reportes para su equipo de nómina. No procesamos pagos de nómina ni impuestos.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Consulta%20de%20servicio%3A%20Apoyo%20en%20RR.%20HH.%20y%20N%C3%B3mina">Solicitar este servicio</a></div></div>
+<div class="detail-item" id="service-bilingual"><div class="lang-block active" data-lang="en"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Bilingual Operations</h4><p>Written English-Spanish coordination, client and vendor communication, and administrative follow-up across teams.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Service%20inquiry%3A%20Bilingual%20Operations">Request this service</a></div><div class="lang-block" data-lang="es"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Operaciones Bilingües</h4><p>Coordinación escrita en inglés y español, comunicación con clientes y proveedores, y seguimiento administrativo entre equipos.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Consulta%20de%20servicio%3A%20Operaciones%20Biling%C3%BCes">Solicitar este servicio</a></div></div>
+<div class="detail-item" id="service-personal"><div class="lang-block active" data-lang="en"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Personal Assistant Services</h4><p>Appointment coordination, travel and hotel reservations, online forms and everyday administrative tasks for individuals.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Service%20inquiry%3A%20Personal%20Assistant%20Services">Request this service</a></div><div class="lang-block" data-lang="es"><h4><i class="fas fa-check-circle" aria-hidden="true"></i> Servicios de Asistencia Personal</h4><p>Coordinación de citas, reservas de viajes y hoteles, formularios en línea y trámites administrativos cotidianos para particulares.</p><a class="service-request" href="mailto:northbridge.virtual@gmail.com?subject=Consulta%20de%20servicio%3A%20Servicios%20de%20Asistencia%20Personal">Solicitar este servicio</a></div></div></div>
+</section>
 
-      <!-- ADD-ONS GRID -->
-      <div class="lang-block active" id="addon-title-en">
-        <div class="addons-title">Specialized Add-On Modules:</div>
-      </div>
-      <div class="lang-block" id="addon-title-es">
-        <div class="addons-title">Módulos Especializados Adicionales:</div>
-      </div>
-
-      <div class="services-grid">
-        
-        <!-- Addon 1 -->
-        <a href="#services-detail" class="service-card">
-          <div class="card-icon"><i class="fas fa-calendar-alt"></i></div>
-          <div class="lang-block active" id="a1-en">
-            <div class="card-title">Time Tracking &<br>Pre-Payroll Admin</div>
-            <p class="card-desc">Hours auditing, vacation tracking, and timecard prep.</p>
-          </div>
-          <div class="lang-block" id="a1-es">
-            <div class="card-title">Control de Horas y<br>Pre-Nómina</div>
-            <p class="card-desc">Auditoría de horas, control de vacaciones y preparación de reportes de tiempo.</p>
-          </div>
-        </a>
-
-        <!-- Addon 2 -->
-        <a href="#services-detail" class="service-card">
-          <div class="card-icon"><i class="fas fa-headset"></i></div>
-          <div class="lang-block active" id="a2-en">
-            <div class="card-title">Bilingual<br>Operations</div>
-            <p class="card-desc">Seamless management between US teams and Latin America talent.</p>
-          </div>
-          <div class="lang-block" id="a2-es">
-            <div class="card-title">Operaciones<br>Bilingües</div>
-            <p class="card-desc">Coordinación fluida entre equipos de EE. UU. y personal de Latinoamérica.</p>
-          </div>
-        </a>
-
-        <!-- Addon 3 -->
-        <a href="#services-detail" class="service-card">
-          <div class="card-icon"><i class="fas fa-file-invoice-dollar"></i></div>
-          <div class="lang-block active" id="a3-en">
-            <div class="card-title">Data Entry &<br>Accounts Receivable</div>
-            <p class="card-desc">CRM maintenance, payment follow-ups, and invoice tracking.</p>
-          </div>
-          <div class="lang-block" id="a3-es">
-            <div class="card-title">Ingreso de Datos y<br>Cobro de Cuentas</div>
-            <p class="card-desc">Actualización de CRM, seguimiento de pagos y facturas pendientes.</p>
-          </div>
-        </a>
-
-      </div>
-
-    </section>
-
-    <!-- DETAILED SERVICES SECTION -->
-    <section class="section-block" id="services-detail">
-      <div class="lang-block active" id="serv-det-en">
-        <h2 class="section-title">Detailed Service Overview</h2>
-        <div class="details-list">
-          <div class="detail-item">
-            <h4><i class="fas fa-check-circle"></i> Executive Virtual Support (Core)</h4>
-            <p>Email inbox triage, calendar management, appointment scheduling, vendor communication, and structured daily checklists essential for operational clarity.</p>
-          </div>
-          <div class="detail-item">
-            <h4><i class="fas fa-check-circle"></i> Time Tracking & Pre-Payroll Prep</h4>
-            <p>We review hours worked, process vacation requests, and consolidate operational timecards into clean reports for your accounting team. <em>(Note: We manage administrative data prep; we do not process direct payroll, taxes, or disbursements).</em></p>
-          </div>
-          <div class="detail-item">
-            <h4><i class="fas fa-check-circle"></i> Bilingual Operations Coordination</h4>
-            <p>Clear English-Spanish task translation, operational oversight, and team alignment across remote teams working in Latin America.</p>
-          </div>
-          <div class="detail-item">
-            <h4><i class="fas fa-check-circle"></i> Data Entry & Accounts Receivable Follow-up</h4>
-            <p>CRM maintenance, record updates, invoice tracking, and polite payment follow-ups to ensure your outstanding accounts receivable remain current.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="lang-block" id="serv-det-es">
-        <h2 class="section-title">Detalle de Nuestros Servicios</h2>
-        <div class="details-list">
-          <div class="detail-item">
-            <h4><i class="fas fa-check-circle"></i> Asistencia Virtual Ejecutiva (Base)</h4>
-            <p>Filtro y respuesta de correo electrónico, gestión de agenda y calendarios, coordinación de llamadas y listas de tareas operativas esenciales.</p>
-          </div>
-          <div class="detail-item">
-            <h4><i class="fas fa-check-circle"></i> Control de Horas y Pre-Nómina</h4>
-            <p>Revisamos horas trabajadas, gestionamos permisos y consolidamos reportes de tiempo para su departamento de contabilidad. <em>(Nota: Preparamos los datos administrativos; no realizamos dispersión de fondos, emisión de roles ni impuestos).</em></p>
-          </div>
-          <div class="detail-item">
-            <h4><i class="fas fa-check-circle"></i> Coordinación Operativa Bilingüe</h4>
-            <p>Traducción precisa de tareas, alineación operativa e integración continua entre equipos directivos y colaboradores en Latinoamérica.</p>
-          </div>
-          <div class="detail-item">
-            <h4><i class="fas fa-check-circle"></i> Registro de Datos y Cobro de Cuentas</h4>
-            <p>Mantenimiento de bases de datos, actualización de CRM, gestión de facturas y seguimiento constante de pagos pendientes para mantener sus cuentas al día.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-     <!-- ABOUT US SECTION -->
+<!-- ABOUT US SECTION -->
     <section class="section-block" id="about">
       <div class="lang-block active" id="about-det-en">
         <h2 class="section-title">About NorthBridge Support Services</h2>
-        <p>We’re NorthBridge Support Services, a business based in Moncton, New Brunswick. We provide remote administrative and operations support to small businesses, with services that fit the way you work. That might mean managing your calendar and booking appointments, keeping up with emails and invoices, or organizing records and preparing timesheets for payroll.</p>
+        <p>We’re NorthBridge Support Services, a business based in Moncton, New Brunswick. We provide remote administrative and operations support to individuals and small businesses, with services that fit the way you work. That might mean managing your calendar and booking appointments, keeping up with emails and invoices, or organizing records and preparing timesheets for payroll.</p>
         <p>We start by getting to know your business and finding out where an extra hand would make your day easier. Together, we agree on what we’ll handle and how we’ll keep you updated. We work in English and Spanish.</p>
       </div>
       <div class="lang-block" id="about-det-es">
         <h2 class="section-title">Sobre NorthBridge Support Services</h2>
-        <p>Somos NorthBridge Support Services, un negocio de Moncton, New Brunswick. Ofrecemos apoyo administrativo y operativo remoto a pequeños negocios, según su forma de trabajar. Podemos ayudarte, por ejemplo, a gestionar tu agenda y coordinar citas, dar seguimiento a correos y facturas, u organizar registros y preparar las horas para la nómina.</p>
+        <p>Somos NorthBridge Support Services, un negocio de Moncton, New Brunswick. Ofrecemos apoyo administrativo y operativo remoto a particulares y pequeños negocios, según su forma de trabajar. Podemos ayudarte, por ejemplo, a gestionar tu agenda y coordinar citas, dar seguimiento a correos y facturas, u organizar registros y preparar las horas para la nómina.</p>
         <p>Primero conocemos tu negocio y vemos en qué tareas te vendría bien una mano. Juntos acordamos de qué nos encargamos y cómo te mantenemos al tanto. Trabajamos en inglés y español.</p>
       </div>
     </section>
@@ -701,18 +601,18 @@
 
   <script>
     function switchLang(lang) {
-      document.querySelectorAll('.lang-block, .lang-inline').forEach(el => el.classList.remove('active'));
-      document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
-      
-     if (lang === 'en') {
-        document.querySelectorAll('#hero-en, #core-en, #addon-title-en, #a1-en, #a2-en, #a3-en, #serv-det-en, #about-det-en, #contact-det-en, #nav-home-en, #nav-serv-en, #nav-about-en, #nav-cont-en').forEach(el => el.classList.add('active'));
-        document.querySelectorAll('.lang-btn')[0].classList.add('active');
-      } else {
-        document.querySelectorAll('#hero-es, #core-es, #addon-title-es, #a1-es, #a2-es, #a3-es, #serv-det-es, #about-det-es, #contact-det-es, #nav-home-es, #nav-serv-es, #nav-about-es, #nav-cont-es').forEach(el => el.classList.add('active'));
-        document.querySelectorAll('.lang-btn')[1].classList.add('active');
-      }
+      if (!['en','es'].includes(lang)) return;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-block, .lang-inline').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang || el.id.endsWith('-' + lang));
+      });
+      document.querySelectorAll('.lang-btn').forEach((el,i) => {
+        el.classList.toggle('active', i === (lang === 'en' ? 0 : 1));
+        el.setAttribute('aria-pressed', String(i === (lang === 'en' ? 0 : 1)));
+      });
     }
   </script>
 
 </body>
 </html>
+
